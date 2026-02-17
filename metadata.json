@@ -1,0 +1,7 @@
+{
+  "name": "Vajra Fitness - Elite AI Strength",
+  "description": "A premium dark-themed fitness experience featuring AI-powered custom training protocols and seamless WhatsApp integration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
